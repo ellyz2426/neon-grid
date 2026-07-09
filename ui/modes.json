@@ -1,0 +1,354 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "GAME MODES"
+        ],
+        "properties": {
+          "fontsize": "20",
+          "fontweight": "bold",
+          "color": "#00ccff"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "CLASSIC - 3 lives, infinite waves"
+            ],
+            "properties": {
+              "name": "btn-classic",
+              "fontsize": "12",
+              "color": "#00ffff",
+              "backgroundcolor": "#002233",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "EVOLVED - New enemies unlock"
+            ],
+            "properties": {
+              "name": "btn-evolved",
+              "fontsize": "12",
+              "color": "#88ff88",
+              "backgroundcolor": "#002200",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "DEADLINE - 90s score attack"
+            ],
+            "properties": {
+              "name": "btn-deadline",
+              "fontsize": "12",
+              "color": "#ff8800",
+              "backgroundcolor": "#221100",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "PACIFISM - No shooting"
+            ],
+            "properties": {
+              "name": "btn-pacifism",
+              "fontsize": "12",
+              "color": "#ff88ff",
+              "backgroundcolor": "#220022",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "WAVES - Discrete wave-based"
+            ],
+            "properties": {
+              "name": "btn-waves",
+              "fontsize": "12",
+              "color": "#ffff00",
+              "backgroundcolor": "#222200",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-8"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "BOSS RUSH - Boss every wave"
+            ],
+            "properties": {
+              "name": "btn-boss_rush",
+              "fontsize": "12",
+              "color": "#ff4444",
+              "backgroundcolor": "#220000",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-9"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "ZEN - Infinite lives, relax"
+            ],
+            "properties": {
+              "name": "btn-zen",
+              "fontsize": "12",
+              "color": "#8888ff",
+              "backgroundcolor": "#000022",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-10"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "HARDCORE - 1 life, fast enemies"
+            ],
+            "properties": {
+              "name": "btn-hardcore",
+              "fontsize": "12",
+              "color": "#ff0044",
+              "backgroundcolor": "#220000",
+              "padding": "6",
+              "borderradius": "4",
+              "cursor": "pointer",
+              "width": "220",
+              "textalign": "center"
+            },
+            "dataUid": "uid-11"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "BACK"
+                ],
+                "properties": {
+                  "name": "btn-back",
+                  "fontsize": "12",
+                  "color": "#888888",
+                  "backgroundcolor": "#111111",
+                  "padding": "6",
+                  "borderradius": "6",
+                  "cursor": "pointer",
+                  "width": "140",
+                  "textalign": "center"
+                },
+                "dataUid": "uid-13"
+              }
+            ],
+            "properties": {
+              "height": "4"
+            },
+            "dataUid": "uid-12"
+          }
+        ],
+        "properties": {
+          "height": "4"
+        },
+        "dataUid": "uid-3"
+      }
+    ],
+    "properties": {
+      "backgroundcolor": "#001122ee",
+      "borderradius": "12",
+      "padding": "16",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "6"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 13,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 73
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 13,
+        "column": 0
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 200
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 4,
+        "column": 195
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 2
+      },
+      "end": {
+        "line": 5,
+        "column": 195
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 2
+      },
+      "end": {
+        "line": 6,
+        "column": 190
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 2
+      },
+      "end": {
+        "line": 7,
+        "column": 192
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 8,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 196
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 9,
+        "column": 190
+      }
+    },
+    "uid-11": {
+      "start": {
+        "line": 10,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 199
+      }
+    },
+    "uid-12": {
+      "start": {
+        "line": 11,
+        "column": 2
+      },
+      "end": {
+        "line": 13,
+        "column": 0
+      }
+    },
+    "uid-13": {
+      "start": {
+        "line": 12,
+        "column": 2
+      },
+      "end": {
+        "line": 12,
+        "column": 168
+      }
+    }
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "GAME OVER"
+        ],
+        "properties": {
+          "fontsize": "24",
+          "fontweight": "bold",
+          "color": "#ff0044"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "0"
+            ],
+            "properties": {
+              "name": "final-score",
+              "fontsize": "20",
+              "fontweight": "bold",
+              "color": "#00ffff"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Best: 1x"
+            ],
+            "properties": {
+              "name": "final-multi",
+              "fontsize": "14",
+              "color": "#ffff00"
+            },
+            "dataUid": "uid-5"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "0 kills"
+            ],
+            "properties": {
+              "name": "final-kills",
+              "fontsize": "14",
+              "color": "#ff8800"
+            },
+            "dataUid": "uid-6"
+          },
+          {
+            "sourceTag": "text",
+            "type": "custom",
+            "children": [
+              "Wave 0"
+            ],
+            "properties": {
+              "name": "final-wave",
+              "fontsize": "14",
+              "color": "#88ff88"
+            },
+            "dataUid": "uid-7"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "RETRY"
+                ],
+                "properties": {
+                  "name": "btn-retry",
+                  "fontsize": "16",
+                  "fontweight": "bold",
+                  "color": "#00ff88",
+                  "backgroundcolor": "#003322",
+                  "padding": "8",
+                  "borderradius": "6",
+                  "cursor": "pointer",
+                  "width": "180",
+                  "textalign": "center"
+                },
+                "dataUid": "uid-9"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "MAIN MENU"
+                ],
+                "properties": {
+                  "name": "btn-menu",
+                  "fontsize": "14",
+                  "color": "#aaaaaa",
+                  "backgroundcolor": "#111111",
+                  "padding": "6",
+                  "borderradius": "6",
+                  "cursor": "pointer",
+                  "width": "180",
+                  "textalign": "center"
+                },
+                "dataUid": "uid-10"
+              }
+            ],
+            "properties": {
+              "height": "12"
+            },
+            "dataUid": "uid-8"
+          }
+        ],
+        "properties": {
+          "height": "8"
+        },
+        "dataUid": "uid-3"
+      }
+    ],
+    "properties": {
+      "backgroundcolor": "#110000ee",
+      "borderradius": "12",
+      "padding": "20",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "10"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 10,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 72
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 0
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 3,
+        "column": 83
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 2
+      },
+      "end": {
+        "line": 4,
+        "column": 72
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 2
+      },
+      "end": {
+        "line": 5,
+        "column": 71
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 2
+      },
+      "end": {
+        "line": 6,
+        "column": 69
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 0
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 8,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 188
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 9,
+        "column": 173
+      }
+    }
+  }
+}

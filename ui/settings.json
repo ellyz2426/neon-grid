@@ -1,0 +1,245 @@
+{
+  "element": {
+    "sourceTag": "panel",
+    "type": "custom",
+    "children": [
+      {
+        "sourceTag": "text",
+        "type": "custom",
+        "children": [
+          "SETTINGS"
+        ],
+        "properties": {
+          "fontsize": "20",
+          "fontweight": "bold",
+          "color": "#aaaaaa"
+        },
+        "dataUid": "uid-2"
+      },
+      {
+        "sourceTag": "container",
+        "type": "custom",
+        "children": [
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "SFX Volume:"
+                ],
+                "properties": {
+                  "fontsize": "14",
+                  "color": "#cccccc"
+                },
+                "dataUid": "uid-5"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "[-]"
+                ],
+                "properties": {
+                  "name": "btn-sfx-down",
+                  "fontsize": "14",
+                  "color": "#ff4444",
+                  "backgroundcolor": "#220000",
+                  "padding": "4",
+                  "borderradius": "4",
+                  "cursor": "pointer"
+                },
+                "dataUid": "uid-6"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "50%"
+                ],
+                "properties": {
+                  "name": "sfx-val",
+                  "fontsize": "14",
+                  "color": "#00ffff",
+                  "width": "50",
+                  "textalign": "center"
+                },
+                "dataUid": "uid-7"
+              },
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "[+]"
+                ],
+                "properties": {
+                  "name": "btn-sfx-up",
+                  "fontsize": "14",
+                  "color": "#00ff88",
+                  "backgroundcolor": "#002200",
+                  "padding": "4",
+                  "borderradius": "4",
+                  "cursor": "pointer"
+                },
+                "dataUid": "uid-8"
+              }
+            ],
+            "properties": {
+              "flexdirection": "row",
+              "alignitems": "center",
+              "gap": "8"
+            },
+            "dataUid": "uid-4"
+          },
+          {
+            "sourceTag": "container",
+            "type": "custom",
+            "children": [
+              {
+                "sourceTag": "text",
+                "type": "custom",
+                "children": [
+                  "BACK"
+                ],
+                "properties": {
+                  "name": "btn-back",
+                  "fontsize": "14",
+                  "color": "#888888",
+                  "backgroundcolor": "#111111",
+                  "padding": "6",
+                  "borderradius": "6",
+                  "cursor": "pointer",
+                  "width": "160",
+                  "textalign": "center"
+                },
+                "dataUid": "uid-10"
+              }
+            ],
+            "properties": {
+              "height": "12"
+            },
+            "dataUid": "uid-9"
+          }
+        ],
+        "properties": {
+          "height": "8"
+        },
+        "dataUid": "uid-3"
+      }
+    ],
+    "properties": {
+      "backgroundcolor": "#111111ee",
+      "borderradius": "12",
+      "padding": "20",
+      "flexdirection": "column",
+      "alignitems": "center",
+      "gap": "10"
+    },
+    "dataUid": "uid-1"
+  },
+  "classes": {},
+  "ranges": {
+    "uid-1": {
+      "start": {
+        "line": 0,
+        "column": 0
+      },
+      "end": {
+        "line": 11,
+        "column": 8
+      }
+    },
+    "uid-2": {
+      "start": {
+        "line": 1,
+        "column": 2
+      },
+      "end": {
+        "line": 1,
+        "column": 71
+      }
+    },
+    "uid-3": {
+      "start": {
+        "line": 2,
+        "column": 2
+      },
+      "end": {
+        "line": 11,
+        "column": 0
+      }
+    },
+    "uid-4": {
+      "start": {
+        "line": 3,
+        "column": 2
+      },
+      "end": {
+        "line": 8,
+        "column": 14
+      }
+    },
+    "uid-5": {
+      "start": {
+        "line": 4,
+        "column": 4
+      },
+      "end": {
+        "line": 4,
+        "column": 58
+      }
+    },
+    "uid-6": {
+      "start": {
+        "line": 5,
+        "column": 4
+      },
+      "end": {
+        "line": 5,
+        "column": 142
+      }
+    },
+    "uid-7": {
+      "start": {
+        "line": 6,
+        "column": 4
+      },
+      "end": {
+        "line": 6,
+        "column": 95
+      }
+    },
+    "uid-8": {
+      "start": {
+        "line": 7,
+        "column": 4
+      },
+      "end": {
+        "line": 7,
+        "column": 140
+      }
+    },
+    "uid-9": {
+      "start": {
+        "line": 9,
+        "column": 2
+      },
+      "end": {
+        "line": 11,
+        "column": 0
+      }
+    },
+    "uid-10": {
+      "start": {
+        "line": 10,
+        "column": 2
+      },
+      "end": {
+        "line": 10,
+        "column": 168
+      }
+    }
+  }
+}
