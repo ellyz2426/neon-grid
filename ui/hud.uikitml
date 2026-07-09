@@ -1,0 +1,7 @@
+<panel backgroundColor="#00000088" borderRadius="8" padding="8" flexDirection="row" alignItems="center" gap="16" justifyContent="space-between">
+  <text name="score" fontSize="18" fontWeight="bold" color="#00ffff">0</text>
+  <text name="multi" fontSize="14" fontWeight="bold" color="#ffff00">1x</text>
+  <text name="lives" fontSize="14" color="#ff4444">x3</text>
+  <text name="wave" fontSize="14" color="#88ff88">W1</text>
+  <text name="timer" fontSize="14" color="#ff8800"></text>
+</panel>

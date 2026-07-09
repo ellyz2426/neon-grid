@@ -1,0 +1,30 @@
+<panel backgroundColor="#000022ee" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text fontSize="20" fontWeight="bold" color="#8888ff">STATS</text>
+  <container height="4" />
+  <container flexDirection="row" justifyContent="space-between" width="220">
+    <text fontSize="12" color="#aaaaaa">Total Kills</text>
+    <text name="stat-kills" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="220">
+    <text fontSize="12" color="#aaaaaa">Geoms Collected</text>
+    <text name="stat-geoms" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="220">
+    <text fontSize="12" color="#aaaaaa">Play Time</text>
+    <text name="stat-time" fontSize="12" color="#ffffff">0m</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="220">
+    <text fontSize="12" color="#aaaaaa">Games Played</text>
+    <text name="stat-games" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="220">
+    <text fontSize="12" color="#aaaaaa">Best Multiplier</text>
+    <text name="stat-best-multi" fontSize="12" color="#ffffff">1x</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="220">
+    <text fontSize="12" color="#aaaaaa">Best Wave</text>
+    <text name="stat-best-wave" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container height="6" />
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="140" textAlign="center">BACK</text>
+</panel>

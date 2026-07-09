@@ -1,0 +1,18 @@
+<panel backgroundColor="#220022ee" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text fontSize="18" fontWeight="bold" color="#ff88ff">SKINS</text>
+  <container height="4" />
+  <container flexDirection="row" gap="6" flexWrap="wrap" justifyContent="center">
+    <text name="btn-skin-0" fontSize="12" color="#00ffff" backgroundColor="#002233" padding="8" borderRadius="6" cursor="pointer">Cyan</text>
+    <text name="btn-skin-1" fontSize="12" color="#ff00ff" backgroundColor="#220022" padding="8" borderRadius="6" cursor="pointer">Magenta</text>
+    <text name="btn-skin-2" fontSize="12" color="#ffff00" backgroundColor="#222200" padding="8" borderRadius="6" cursor="pointer">Yellow</text>
+    <text name="btn-skin-3" fontSize="12" color="#00ff00" backgroundColor="#002200" padding="8" borderRadius="6" cursor="pointer">Green</text>
+  </container>
+  <container flexDirection="row" gap="6" flexWrap="wrap" justifyContent="center">
+    <text name="btn-skin-4" fontSize="12" color="#ff8800" backgroundColor="#221100" padding="8" borderRadius="6" cursor="pointer">Orange</text>
+    <text name="btn-skin-5" fontSize="12" color="#8888ff" backgroundColor="#000022" padding="8" borderRadius="6" cursor="pointer">Blue</text>
+    <text name="btn-skin-6" fontSize="12" color="#ff4488" backgroundColor="#220011" padding="8" borderRadius="6" cursor="pointer">Pink</text>
+    <text name="btn-skin-7" fontSize="12" color="#ffffff" backgroundColor="#222222" padding="8" borderRadius="6" cursor="pointer">White</text>
+  </container>
+  <container height="6" />
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="140" textAlign="center">BACK</text>
+</panel>

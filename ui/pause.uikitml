@@ -1,0 +1,6 @@
+<panel backgroundColor="#001122ee" borderRadius="12" padding="20" flexDirection="column" alignItems="center" gap="12">
+  <text fontSize="22" fontWeight="bold" color="#00ccff">PAUSED</text>
+  <container height="12" />
+  <text name="btn-resume" fontSize="16" fontWeight="bold" color="#00ff88" backgroundColor="#003322" padding="8" borderRadius="6" cursor="pointer" width="180" textAlign="center">RESUME</text>
+  <text name="btn-quit" fontSize="14" color="#ff4444" backgroundColor="#220000" padding="6" borderRadius="6" cursor="pointer" width="180" textAlign="center">QUIT TO MENU</text>
+</panel>

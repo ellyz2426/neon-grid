@@ -1,0 +1,11 @@
+<panel backgroundColor="#222200ee" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text fontSize="18" fontWeight="bold" color="#ffcc00">THEMES</text>
+  <container height="4" />
+  <text name="btn-theme-0" fontSize="12" color="#0088cc" backgroundColor="#001122" padding="8" borderRadius="4" cursor="pointer" width="180" textAlign="center">Cyber</text>
+  <text name="btn-theme-1" fontSize="12" color="#ff8800" backgroundColor="#221100" padding="8" borderRadius="4" cursor="pointer" width="180" textAlign="center">Inferno</text>
+  <text name="btn-theme-2" fontSize="12" color="#00cc00" backgroundColor="#001100" padding="8" borderRadius="4" cursor="pointer" width="180" textAlign="center">Matrix</text>
+  <text name="btn-theme-3" fontSize="12" color="#cc00ff" backgroundColor="#110022" padding="8" borderRadius="4" cursor="pointer" width="180" textAlign="center">Vaporwave</text>
+  <text name="btn-theme-4" fontSize="12" color="#88ccff" backgroundColor="#001122" padding="8" borderRadius="4" cursor="pointer" width="180" textAlign="center">Arctic</text>
+  <container height="6" />
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="140" textAlign="center">BACK</text>
+</panel>

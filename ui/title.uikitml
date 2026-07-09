@@ -1,0 +1,14 @@
+<panel backgroundColor="#000811" borderRadius="12" padding="20" flexDirection="column" alignItems="center" gap="12">
+  <text name="game-title" fontSize="28" fontWeight="bold" color="#00ffff">NEON GRID</text>
+  <text fontSize="12" color="#0088cc">TWIN-STICK ARENA SHOOTER</text>
+  <container height="8" />
+  <text name="btn-play" fontSize="16" fontWeight="bold" color="#00ff88" backgroundColor="#003322" padding="8" borderRadius="6" cursor="pointer" width="200" textAlign="center">PLAY</text>
+  <text name="btn-modes" fontSize="14" color="#00ccff" backgroundColor="#002244" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">GAME MODES</text>
+  <text name="btn-skins" fontSize="14" color="#ff88ff" backgroundColor="#220022" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">SKINS</text>
+  <text name="btn-themes" fontSize="14" color="#ffcc00" backgroundColor="#222200" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">THEMES</text>
+  <text name="btn-achievements" fontSize="14" color="#ff8800" backgroundColor="#221100" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">ACHIEVEMENTS</text>
+  <text name="btn-leaderboard" fontSize="14" color="#88ff88" backgroundColor="#002200" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">LEADERBOARD</text>
+  <text name="btn-stats" fontSize="14" color="#8888ff" backgroundColor="#000022" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">STATS</text>
+  <text name="btn-settings" fontSize="14" color="#aaaaaa" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">SETTINGS</text>
+  <text name="btn-help" fontSize="14" color="#666666" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="200" textAlign="center">HELP</text>
+</panel>

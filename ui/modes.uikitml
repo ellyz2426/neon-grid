@@ -1,0 +1,14 @@
+<panel backgroundColor="#001122ee" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="6">
+  <text fontSize="20" fontWeight="bold" color="#00ccff">GAME MODES</text>
+  <container height="4" />
+  <text name="btn-classic" fontSize="12" color="#00ffff" backgroundColor="#002233" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">CLASSIC - 3 lives, infinite waves</text>
+  <text name="btn-evolved" fontSize="12" color="#88ff88" backgroundColor="#002200" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">EVOLVED - New enemies unlock</text>
+  <text name="btn-deadline" fontSize="12" color="#ff8800" backgroundColor="#221100" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">DEADLINE - 90s score attack</text>
+  <text name="btn-pacifism" fontSize="12" color="#ff88ff" backgroundColor="#220022" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">PACIFISM - No shooting</text>
+  <text name="btn-waves" fontSize="12" color="#ffff00" backgroundColor="#222200" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">WAVES - Discrete wave-based</text>
+  <text name="btn-boss_rush" fontSize="12" color="#ff4444" backgroundColor="#220000" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">BOSS RUSH - Boss every wave</text>
+  <text name="btn-zen" fontSize="12" color="#8888ff" backgroundColor="#000022" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">ZEN - Infinite lives, relax</text>
+  <text name="btn-hardcore" fontSize="12" color="#ff0044" backgroundColor="#220000" padding="6" borderRadius="4" cursor="pointer" width="220" textAlign="center">HARDCORE - 1 life, fast enemies</text>
+  <container height="4" />
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="140" textAlign="center">BACK</text>
+</panel>

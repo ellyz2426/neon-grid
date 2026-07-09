@@ -1,0 +1,19 @@
+<panel backgroundColor="#111100ee" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="6">
+  <text fontSize="20" fontWeight="bold" color="#ff8800">ACHIEVEMENTS</text>
+  <text name="achv-count" fontSize="12" color="#888888">0/40</text>
+  <container height="4" />
+  <text name="achv-0" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-1" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-2" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-3" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-4" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-5" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-6" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-7" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-8" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-9" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-10" fontSize="10" color="#cccccc">[ ] ---</text>
+  <text name="achv-11" fontSize="10" color="#cccccc">[ ] ---</text>
+  <container height="4" />
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="140" textAlign="center">BACK</text>
+</panel>

@@ -1,0 +1,4 @@
+<panel backgroundColor="#00000088" borderRadius="6" padding="6" flexDirection="row" alignItems="center" gap="8">
+  <text name="power-name" fontSize="10" fontWeight="bold" color="#ff8800">POWER</text>
+  <text name="power-time" fontSize="10" color="#ffff00">8s</text>
+</panel>

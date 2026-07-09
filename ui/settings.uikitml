@@ -1,0 +1,12 @@
+<panel backgroundColor="#111111ee" borderRadius="12" padding="20" flexDirection="column" alignItems="center" gap="10">
+  <text fontSize="20" fontWeight="bold" color="#aaaaaa">SETTINGS</text>
+  <container height="8" />
+  <container flexDirection="row" alignItems="center" gap="8">
+    <text fontSize="14" color="#cccccc">SFX Volume:</text>
+    <text name="btn-sfx-down" fontSize="14" color="#ff4444" backgroundColor="#220000" padding="4" borderRadius="4" cursor="pointer">[-]</text>
+    <text name="sfx-val" fontSize="14" color="#00ffff" width="50" textAlign="center">50%</text>
+    <text name="btn-sfx-up" fontSize="14" color="#00ff88" backgroundColor="#002200" padding="4" borderRadius="4" cursor="pointer">[+]</text>
+  </container>
+  <container height="12" />
+  <text name="btn-back" fontSize="14" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="160" textAlign="center">BACK</text>
+</panel>

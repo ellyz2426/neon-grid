@@ -1,0 +1,38 @@
+<panel backgroundColor="#002200ee" borderRadius="12" padding="16" flexDirection="column" alignItems="center" gap="8">
+  <text fontSize="20" fontWeight="bold" color="#88ff88">LEADERBOARD</text>
+  <container height="4" />
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#00ffff">Classic</text>
+    <text name="lb-classic" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#88ff88">Evolved</text>
+    <text name="lb-evolved" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#ff8800">Deadline</text>
+    <text name="lb-deadline" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#ff88ff">Pacifism</text>
+    <text name="lb-pacifism" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#ffff00">Waves</text>
+    <text name="lb-waves" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#ff4444">Boss Rush</text>
+    <text name="lb-boss_rush" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#8888ff">Zen</text>
+    <text name="lb-zen" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container flexDirection="row" justifyContent="space-between" width="240">
+    <text fontSize="12" color="#ff0044">Hardcore</text>
+    <text name="lb-hardcore" fontSize="12" color="#ffffff">0</text>
+  </container>
+  <container height="6" />
+  <text name="btn-back" fontSize="12" color="#888888" backgroundColor="#111111" padding="6" borderRadius="6" cursor="pointer" width="140" textAlign="center">BACK</text>
+</panel>
